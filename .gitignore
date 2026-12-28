@@ -1,0 +1,18 @@
+# Local credentials and runtime state
+.sgs_token
+.sgxh_state*.json
+sgxh_summary/
+*.log
+.env
+.env.*
+__pycache__/
+*.pyc
+
+# Never commit keys, signing material or admin config
+*.key
+*.keystore
+*.jks
+admin.key
+app.key
+apk-signing.*
+ql.env
